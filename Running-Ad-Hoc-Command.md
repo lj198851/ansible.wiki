@@ -22,7 +22,7 @@ ansible-doc -l
 
 
 
-###### displays ping module
+#### displays ping module
 
 ```
 ansilbe-doc ping
